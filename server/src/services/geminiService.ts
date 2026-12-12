@@ -57,7 +57,7 @@ Required JSON:
 }`;
 
   const response = await ai.models.generateContent({
-    model: 'gemini-1.5-flash',
+    model: process.env.GEMINI_MODEL || 'gemini-3.8-flash',
     contents: prompt,
     config: {
       systemInstruction: SYSTEM_INSTRUCTION,
@@ -133,7 +133,7 @@ Required JSON:
 }`;
 
   const response = await ai.models.generateContent({
-    model: 'gemini-1.5-flash',
+    model: process.env.GEMINI_MODEL || 'gemini-3.8-flash',
     contents: prompt,
     config: { systemInstruction: SYSTEM_INSTRUCTION, responseMimeType: "application/json" }
   });
@@ -185,7 +185,7 @@ Required JSON:
 }`;
 
   const response = await ai.models.generateContent({
-    model: 'gemini-1.5-flash',
+    model: process.env.GEMINI_MODEL || 'gemini-3.8-flash',
     contents: prompt,
     config: { systemInstruction: SYSTEM_INSTRUCTION, responseMimeType: "application/json" }
   });
@@ -236,7 +236,7 @@ Required JSON:
 }`;
 
   const response = await ai.models.generateContent({
-    model: 'gemini-1.5-flash',
+    model: process.env.GEMINI_MODEL || 'gemini-3.8-flash',
     contents: prompt,
     config: { systemInstruction: SYSTEM_INSTRUCTION, responseMimeType: "application/json" }
   });

@@ -40,7 +40,7 @@ app.use('/api/study-plans', studyPlanRoutes);
 app.use((err: any, req: Request, res: Response, next: NextFunction) => {
   console.error(err);
   if (err instanceof z.ZodError) {
-    return res.status(400).json({ error: 'Validation Error', details: err.errors });
+    return res.status(400).json({ error: 'Validation Error', details: err.issues });
   }
   res.status(500).json({ error: 'Internal Server Error' });
 });
